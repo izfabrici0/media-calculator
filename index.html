@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English 2 - Kelly Grade Feedback</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <div class="page">
+    <main class="card">
+      <header class="top-bar">
+        <h1>English 2 - Teacher Kelly</h1>
+        <p><span></span>Calculate average<span></span></p>
+      </header>
+
+      <form id="gradeForm" class="grade-form">
+        <div class="input-group">
+          <input id="nota1" type="number" step="0.1" min="0" max="10" placeholder=" " required />
+          <label for="nota1">Grade 1</label>
+        </div>
+        <div class="input-group">
+          <input id="nota2" type="number" step="0.1" min="0" max="10" placeholder=" " required />
+          <label for="nota2">Grade 2</label>
+        </div>
+        <button type="submit" id="calculateBtn"><i class="fas fa-calculator"></i> Calculate Average</button>
+      </form>
+
+      <div id="container">
+        <div id="success-box" class="result-box hidden">
+          <div class="dot"></div>
+          <div class="dot two"></div>
+          <div class="face">
+            <div class="eye"></div>
+            <div class="eye right"></div>
+            <div class="mouth happy"></div>
+          </div>
+          <div class="shadow scale"></div>
+          <div class="message">
+            <h1 class="alert">APPROVED</h1>
+            <p id="success-text">Great! Continue the excellent study.</p>
+          </div>
+          <button class="button-box" id="btn-success" type="button">
+            <h1 class="green">Continue</h1>
+          </button>
+        </div>
+
+        <div id="error-box" class="result-box hidden">
+          <div class="dot"></div>
+          <div class="dot two"></div>
+          <div class="face2">
+            <div class="eye"></div>
+            <div class="eye right"></div>
+            <div class="mouth sad"></div>
+          </div>
+          <div class="shadow move"></div>
+          <div class="message">
+            <h1 class="alert">REPROVED</h1>
+            <p id="error-text">Oh no, something went wrong. Study harder.</p>
+          </div>
+          <button class="button-box" id="btn-error" type="button">
+            <h1 class="red">Try Again</h1>
+          </button>
+        </div>
+
+        <div id="exam-box" class="result-box hidden">
+          <div class="dot"></div>
+          <div class="dot two"></div>
+          <div class="face">
+            <div class="eye"></div>
+            <div class="eye right"></div>
+            <div class="mouth normal"></div>
+          </div>
+          <div class="shadow scale"></div>
+          <div class="message">
+            <h1 class="alert">EXAM</h1>
+            <p id="exam-text">At 5.0, you are on the edge. Review and retest.</p>
+          </div>
+          <button class="button-box" id="btn-exam" type="button">
+            <h1 class="orange">Review</h1>
+          </button>
+        </div>
+      </div>
+
+      <div class="summary">
+        <p>Average formula: (Grade 1 + Grade 2) / 2</p>
+        <p>Condition:</p>
+        <ul>
+          <li><strong>REPROVED</strong> &lt; 5</li>
+          <li><strong>EXAM</strong> == 5</li>
+          <li><strong>APPROVED</strong> &gt; 5</li>
+        </ul>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
