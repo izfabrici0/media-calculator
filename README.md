@@ -31,15 +31,3 @@ Uma calculadora de médias escolares visualmente atraente e interativa, constru�
 *   **JavaScript (ES6+):** Para a lógica principal de cálculo e manipulação do DOM.
 *   **Anime.js:** Uma biblioteca de animação JavaScript leve e poderosa, usada para criar todos os efeitos dinâmicos.
 *   **Font Awesome:** Para o ícone da calculadora.
-
-## 🚀 Como Executar
-
-1.  Clone o repositório:
-    ```bash
-    git clone https://github.com/seu-usuario/seu-repositorio.git
-    ```
-2.  Navegue até o diretório do projeto:
-    ```bash
-    cd seu-repositorio
-    ```
-3.  Abra o arquivo `index.html` no seu navegador de preferência. E pronto!
